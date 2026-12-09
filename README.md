@@ -4,28 +4,38 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/nanasjsjs216-glitch/late-again-excuse/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef/nanasjsjs216-glitch/late-again-excuse/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef)
 
+## The excuse
+
 > Yesterday-me set three alarms and today-me snoozed every single one out of spite, so I'm here to apologize for both of us.
 
-## Why this excuse works
+## Why it works
 
-Most late excuses blame something else: the traffic, the alarm, the bus, the weather, somebody else entirely. This one blames nobody but yourself — or rather, yourself from yesterday. Yesterday-me did everything right, setting not one but three alarms, and today-me undid all of it on purpose, snoozing every single one out of spite. There is no villain to argue with and no traffic report to check; the culprit and the victim are the same person, twelve hours apart. And instead of defending either version, the speaker apologizes for both of them at once — a double apology for a single lateness. That is the twist that makes it funny and disarming: the excuse collapses into an apology before anyone can object. It is a line a real person could actually say while grinning at the door, half-ashamed and half-proud of how precisely they sabotaged themselves.
+Most late excuses point a finger outward — traffic, a broken alarm, a
+roommate, a power cut. This one points the finger inward, twice over.
+Yesterday's self did everything right and set three alarms; today's
+self looked at all three and snoozed every one of them on purpose, out
+of pure spite toward last night's good intentions. There is no villain
+to blame and no bad luck to hide behind, only a person at war with
+themselves. The punchline lands because the apology then has to cover
+both sides at once: sorry for the planner who tried, and sorry for the
+snoozer who wrecked the plan. It is honest, it is self-inflicted, and
+it turns being late into a confession instead of a defence — no traffic jam required.
 
 ## Run
 
-```bash
+```sh
 python3 main.py
 ```
 
-This writes exactly one line to `/output/entry.txt` (UTF-8, no trailing newline) and sets the file mode to `0644`. Python standard library only — no network, no randomness, no clock — so the output is identical on every run.
+The script writes the excuse line to `/output/entry.txt`, encoded as
+UTF-8, with no trailing newline, and the file mode set to `0644`.
+It uses only the Python standard library and is fully deterministic —
+no network, no randomness, no clock.
 
 ## Bounty
 
-[make.fun — Late Again: The One-Line Excuse](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef)
+Built for the make.fun bounty [Late Again — The One-Line Excuse](https://make.fun/bounty/u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
-
-*One line, two versions of me, zero excuses left.*
-
-*Rewritten 9 Dec 2026 — same line, same badges, verified byte-for-byte.*
+MIT
