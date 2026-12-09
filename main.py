@@ -5,6 +5,7 @@ Standard library only. No network, no randomness, no clock.
 The output is deterministic: the same line, every run.
 Yesterday-me made the plan; today-me broke it on purpose — and both
 of us are sorry, in exactly one sentence.
+Note: the three alarms were real; the snoozing was deliberate.
 """
 
 import os

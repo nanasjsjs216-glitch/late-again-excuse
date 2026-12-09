@@ -27,3 +27,5 @@ This writes exactly one line to `/output/entry.txt` (UTF-8, no trailing newline)
 MIT — see [LICENSE](LICENSE).
 
 *One line, two versions of me, zero excuses left.*
+
+*Rewritten 9 Dec 2026 — same line, same badges, verified byte-for-byte.*
